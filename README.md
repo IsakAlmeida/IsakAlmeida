@@ -41,35 +41,6 @@ Sou **Isak de Amorim Almeida**, moro em **Diadema (SP)** e estudo **Análise e D
 
 ---
 
-## 🚀 Projetos em destaque
-
-A seguir, projetos reais dos quais participei:
-
-### 🏠 Sistema Imobiliário — Projeto Integrador 3º Semestre
-Sistema simples para cadastro e busca de imóveis, desenvolvido como projeto integrador entre Programação Web (back-end) e Front-end (React).
-- **Tecnologias:** Java 21, Spring Boot, MySQL, JdbcTemplate, React, React Router, Axios, CSS Modules
-- **Funcionalidades:** cadastro de imóveis com 5+ campos, tela de cadastro e exibição, API REST (GET e POST), busca por ID, validação de dados no backend
-- **Papel:** Desenvolvedor individual (3ADSB)
-
-### 🌎 TourTech — Projeto Integrador 2º Semestre
-Plataforma web para análise de dados públicos do turismo do estado do Rio de Janeiro, com dashboards interativos.
-- **Tecnologias:** HTML, CSS, JavaScript, API Web, Banco de dados, AWS
-- **Fontes de dados:** Secretaria Municipal de Turismo do Rio de Janeiro, Ministério do Turismo, Governo Federal, FOHB
-- **Papel:** Membro da equipe
-
-### 📊 V3T — Monitoramento de Temperatura e Umidade (1º Semestre)
-Solução IoT para monitoramento de temperatura e umidade em reservatórios industriais para impressão 3D de proteína vegetal.
-- **Tecnologias:** Arduino, sensores de temperatura e umidade, banco de dados relacional, aplicação web
-- **Funcionalidades:** leitura contínua de sensores, dashboard web com gráficos, alertas em tempo real
-- **Papel:** Membro da equipe
-
-### 🖥️ Isak's Machine
-Aplicação simples para conversão de bases numéricas e operações matemáticas básicas.
-- **Tecnologias:** HTML, CSS, JavaScript
-- **Funcionalidades:** conversão entre decimal, binário, octal e hexadecimal; soma, subtração, multiplicação e divisão
-
----
-
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
