@@ -5,20 +5,16 @@ Estudante de ADS e desenvolvedor FullStack
 
 Sou Isak de Amorim Almeida, moro em Diadema (SP) e estudo Análise e Desenvolvimento de Sistemas na SPTech. Trabalho como desenvolvedor FullStack, atuando com Java, Spring Boot, Node.js, C# e Angular Material. Tenho experiência com desenvolvimento assistido por IA e SDD (Spec-Driven Development).
 
-## Estatísticas
-
-<img src="https://github-readme-stats.vercel.app/api?username=IsakAlmeida&show_icons=true&theme=default&hide_border=true&count_private=true" height="140" />
-
 ## Tecnologias
 
 **Back-end**  
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,csharp" />
+![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white) ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white) ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp&logoColor=white)
 
 **Front-end**  
-<img src="https://skillicons.dev/icons?i=angular,react" />
+![Angular Material](https://img.shields.io/badge/-Angular%20Material-DD0031?style=flat&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
 
 **Outras**  
-<img src="https://skillicons.dev/icons?i=git,mysql" />
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 ## Experiência
 
