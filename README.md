@@ -63,13 +63,3 @@ Sou **Isak de Amorim Almeida**, moro em **Diadema (SP)** e estudo **Análise e D
     <img src="https://img.shields.io/badge/Email-isak.almeida@sptech.school-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IsakAlmeida&label=Visitas%20no%20perfil&color=0e75b6&style=for-the-badge" alt="Contador de visitas"/>
-</p>
-
-<p align="center">
-  ⭐️ De um ⭐️ nos repositórios que você gostou!
-</p>
