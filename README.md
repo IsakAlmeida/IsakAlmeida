@@ -46,7 +46,7 @@
 
 <br/><br/>
 
-<p align="center">
+<p align="right">
   <a href="https://linkedin.com/in/isakamorim/">
     <img width="32px" alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white"/>
   </a>
