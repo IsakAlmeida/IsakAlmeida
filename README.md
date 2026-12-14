@@ -50,11 +50,11 @@
   <strong>Contato:</strong>
   <br/><br/>
   <a href="https://linkedin.com/in/isakamorim/">
-    <img width="40px" alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white"/>
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="36" alt="LinkedIn"/>
   </a>
   &#8287;&#8287;&#8287;&#8287;&#8287;
   <a href="mailto:isakamorim13@gmail.com">
-    <img width="40px" alt="Gmail" title="Gmail" src="https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white"/>
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" alt="Gmail"/>
   </a>
 </p>
 
